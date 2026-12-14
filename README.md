@@ -2,6 +2,9 @@
 
 An idea for a city layout. The goal is a dense, mixed use, community focused, as-pedestrian-friendly-as-possible city.
 
+The overall goal is to create a city where everything a person needs is within walking distance: leisure, social,
+exercise, outdoors, work, food and shelter.
+
 This repository is at the idea stage: it holds the concept as first written down, and the plan for testing it.
 
 ## The concept
@@ -53,9 +56,31 @@ This repository is at the idea stage: it holds the concept as first written down
 
 ### The center
 
-- The center of the city is a circle with public facilities in it: schools, city hall, public safety, library, and a
-  large central park.
+- The center of the city is a circle with public facilities in it: schools, city hall, public safety, hospital,
+  library, and a large central park.
 - The outer ring of this public space is also a circular park.
+
+### Community focused: boroughs
+
+- The city is divided into boroughs of roughly 150 people.
+- Each borough has its own name, identity, community space, pocket garden, taxes and community activities.
+
+### Tech enabled: the city app
+
+- The city pushes information to citizens via an app.
+- The same app is used for citizen requests.
+- Public questions (taxes, money usage, new ordinances) are often posed in the app, at both the city and the borough
+  level. The results are non binding.
+- The app has a built-in public forum where any citizen can raise questions.
+
+### Governance
+
+- At the highest level, the city has a benevolent dictator (John).
+- Below that, boroughs are free to self organize, and the app can be used for soliciting public opinion.
+
+### Taxes
+
+Taxes are levied on citizen income, business income and tourism.
 
 ### Climate
 
@@ -69,6 +94,12 @@ The city is small enough to walk from end to end in about an hour: something lik
 ## Open questions
 
 - Is rain an issue for the conveyor network, given that it runs outdoors above the second floors in a wet climate?
+- Are there any obvious major problems with the proposal?
+- Roughly how many people would a city of this size and density fit?
+- What would taxes need to be like to support all of the public infrastructure proposed?
+- What does the US regulatory process for setting something like this up look like? Does it even exist?
+- Has something like this been attempted or done before?
+- At a high level, what are some locations this sort of setup could work in?
 
 ## Project goals
 
