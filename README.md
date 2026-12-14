@@ -5,6 +5,12 @@ An idea for a city layout. The goal is a dense, mixed use, community focused, as
 The overall goal is to create a city where everything a person needs is within walking distance: leisure, social,
 exercise, outdoors, work, food and shelter.
 
+The city has no ambition of becoming self sustaining (unlike Howard's garden cities): food would always come from
+outside.
+
+The project would start small, with just the inner circle carved out and one or more boroughs around it. Shared
+infrastructure would be built out as needed, and boroughs added by demand.
+
 This repository is at the idea stage: it holds the concept as first written down, and the plan for testing it.
 
 ## The concept
@@ -16,12 +22,18 @@ This repository is at the idea stage: it holds the concept as first written down
   city (east to west).
 - Citizens cannot have private cars in the city. There are large public garages at the 4 cardinal points of the city
   which citizens can store their cars in if necessary.
+- The city is designed with the absolute minimum number of 20 ft hard surface paths around buildings needed to meet
+  fire and accessibility codes (larger buildings may help). The city's own fire trucks and ambulances use the same
+  paths.
+- People who cannot walk can get a permit for a low speed (under 15 mph) vehicle.
 
 ### Conveyor network
 
-- A system of conveyor belts for small to medium sized objects runs above the second floors of each building (think of
-  a warehouse conveyor system). It moves groceries, trash and deliveries around.
-- Citizens can order and receive most goods through this system.
+- A system of conveyor belts for small to medium sized objects runs above the second floors (think of a warehouse
+  conveyor system). It moves groceries, trash and deliveries around.
+- The conveyor does not reach every building. It connects hubs where goods arrive and are dispatched, one per
+  borough, which dramatically reduces the cost and complexity of the system.
+- Citizens can order and receive most goods through this system, by way of their borough's hub.
 - It is owned and operated by the city, but all businesses and citizens have access to it. It is supported by tax
   income plus fees.
 
@@ -47,7 +59,7 @@ This repository is at the idea stage: it holds the concept as first written down
 
 ### Nature and green spaces
 
-- Natural surface roads and paths.
+- Natural surface roads and paths, apart from the hard surface paths the codes require.
 - Central roads with enough space for a tree median.
 - Pocket parks distributed generously.
 - A tree lined nature path wrapping the city.
@@ -63,24 +75,34 @@ This repository is at the idea stage: it holds the concept as first written down
 ### Community focused: boroughs
 
 - The city is divided into boroughs of roughly 150 people.
-- Each borough has its own name, identity, community space, pocket garden, taxes and community activities.
+- Each borough has its own name, identity, community space, pocket garden, conveyor hub, taxes and community
+  activities.
 
 ### Tech enabled: the city app
 
 - The city pushes information to citizens via an app.
 - The same app is used for citizen requests.
-- Public questions (taxes, money usage, new ordinances) are often posed in the app, at both the city and the borough
-  level. The results are non binding.
+- Citizens vote in the app on public questions (taxes, money usage, new ordinances), at both the city and the borough
+  level.
+- Any citizen can propose a change through the app.
 - The app has a built-in public forum where any citizen can raise questions.
 
 ### Governance
 
-- At the highest level, the city has a benevolent dictator (John).
-- Below that, boroughs are free to self organize, and the app can be used for soliciting public opinion.
+- The city is run as close to a direct democracy as we can get: citizens vote in the app, and there is a system for
+  citizens to propose changes.
+- This is backed by a strict charter capturing the ideals in this document. The charter is ideally very difficult to
+  change.
+- Below the city level, boroughs are free to self organize, using the app in the same way.
 
 ### Taxes
 
 Taxes are levied on citizen income, business income and tourism.
+
+### Jobs
+
+Jobs come from companies within the city, from remote work, or from commuting to a nearby large city (within half an
+hour by car).
 
 ### Climate
 
@@ -89,7 +111,7 @@ would thrive with minimal care.
 
 ### Size
 
-The city is small enough to walk from end to end in about an hour: something like 3 miles across.
+The city is small enough to walk from end to end in about half an hour: 1.5 miles across.
 
 ## Open questions
 
@@ -102,6 +124,8 @@ First-pass answers to these are in [open-questions.md](open-questions.md).
 - What does the US regulatory process for setting something like this up look like? Does it even exist?
 - Has something like this been attempted or done before?
 - At a high level, what are some locations this sort of setup could work in?
+- What is the minimum population needed to support self sufficient infrastructure such as a hospital? Below that, can
+  the city borrow infrastructure from nearby larger cities?
 
 ## Project goals
 
