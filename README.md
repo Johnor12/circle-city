@@ -93,6 +93,8 @@ The city is small enough to walk from end to end in about an hour: something lik
 
 ## Open questions
 
+First-pass answers to these are in [open-questions.md](open-questions.md).
+
 - Is rain an issue for the conveyor network, given that it runs outdoors above the second floors in a wet climate?
 - Are there any obvious major problems with the proposal?
 - Roughly how many people would a city of this size and density fit?
