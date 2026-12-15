@@ -114,7 +114,7 @@ would thrive with minimal care.
 
 ### Size
 
-The city is small enough to walk from end to end in about half an hour: 1.5 miles across.
+The city is small enough to walk from end to end in about 20 minutes: 1 mile across.
 
 ## Open questions
 
@@ -128,6 +128,7 @@ First-pass answers to these are in [open-questions.md](open-questions.md).
 - At a high level, what are some locations this sort of setup could work in?
 - What is the minimum population needed to support self sufficient infrastructure such as a hospital? Below that, can
   the city borrow infrastructure from nearby larger cities?
+- What are the strongest criticisms of the concept as it stands?
 
 ## Project goals
 

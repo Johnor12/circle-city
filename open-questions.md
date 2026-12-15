@@ -8,10 +8,10 @@ call, not a sourced figure.
 ## The concept these answers assume
 
 The answers were first written for a city 3 miles across run by a benevolent dictator, with a conveyor to every
-building. They were then redone for a smaller, phased city with a conveyor between borough hubs, rooftop walkways and
-mixed use on every ground floor, and have now been redone again for the current concept:
+building. They were then redone for a phased city 1.5 miles across with a conveyor between borough hubs, rooftop
+walkways and mixed use on every ground floor, and have now been redone again for the current concept:
 
-- **Size:** 1.5 miles across, not 3.
+- **Size:** 1 mile across, a 20-minute walk from edge to edge.
 - **Phasing:** the project starts small, with just the inner circle carved out, a first stretch of the mixed-use ring
   around it and one or more boroughs beyond that. Shared infrastructure is built out as needed, and boroughs are
   added by demand.
@@ -34,43 +34,49 @@ vehicles to the same hubs, as in car-free Zermatt. A second pedestrian level ove
 solved no problem, tends to drain life from the street
 ([Minneapolis](https://www.startribune.com/once-celebrated-the-skyways-of-minneapolis-are-now-being-blamed-for-downtowns-empty-streets/600334258)),
 put a public path over every top-floor home, and needed public elevators and roofs built for crowds. Mixed use on
-every ground floor came to about 14 million sq ft of non-residential space, about five times what the city can fill.
+every ground floor gave about 60% of all ground floors to non-residential use, about five times what the city can
+fill. With nearly every floor now homes, the city fits more people per acre, so it has shrunk from 1.5 miles across
+to 1 mile. That holds about 21,000 people; 1.5 miles would now hold about 47,000.
 
 ## Short answers
 
 - **Major problems:** the revisions removed or eased most of the original ones. What remains: paying for it, making
   app-based direct democracy legally binding and financially safe, and the fact that commuting by car keeps most
-  households car owners.
-- **Population:** about 47,000 at a central estimate, within a range of roughly 35,000 to 80,000. Making most ground
-  floors homes instead of commercial space added about a third. That is the cap when fully built, not a target.
+  households car owners. Section 8 adds a critical review of the concept as a whole.
+- **Population:** about 21,000 at a central estimate, within a range of roughly 16,000 to 35,000. Making most ground
+  floors homes let the city shrink to 1 mile across; at 1.5 miles it would hold about 47,000. That is the cap when
+  fully built, not a target.
 - **Taxes:** running the public services costs roughly $4,500 to $6,500 per resident per year, about 7% of income.
-  Construction is about $13 to $20 billion at full build and comes back as rent of very roughly $3,100 to $4,000 per
+  Construction is about $6 to $9 billion at full build and comes back as rent of very roughly $3,100 to $4,000 per
   household per month. A first phase of about 1,000 people is roughly $260 to $390 million of buildings, plus the
   first central facilities.
 - **US regulatory process:** there is no single process. The direct democracy has to live in a private,
   resident-controlled body that owns the city, because US law neither allows app voting in public elections nor
   lets a municipal charter lock itself.
-- **Precedents:** the whole package has never been built, but every piece of it has, somewhere. At this size it is
-  close to Ebenezer Howard's Garden City (1,000 acres, 30,000 people, and shops in a glass arcade ringing the central
-  park) without the farm belt. Arden, Delaware and Co-op City in the Bronx are the nearest governance precedents.
+- **Precedents:** the whole package has never been built, but every piece of it has, somewhere. It is close to
+  Ebenezer Howard's Garden City (1,000 acres, 30,000 people, and shops in a glass arcade ringing the central park) at
+  half the area and without the farm belt. Arden, Delaware and Co-op City in the Bronx are the nearest governance
+  precedents.
 - **Locations:** the edge of a large metro area in Florida, Texas, coastal Georgia, South Carolina or Alabama, or
-  near Honolulu or San Juan. The site is now only about 1,100 acres, which widens the choice a lot.
-- **Minimum population for a hospital:** about where this city ends up. On paper 47,000 people would just fill a
-  small 100-bed hospital, but with a large one half an hour away many residents will go there, so an emergency
-  department and a small satellite hospital is the realistic plan. Borrowing the rest from a city half an hour away
+  near Honolulu or San Juan. The site is now only about 500 acres, which widens the choice a lot.
+- **Minimum population for a hospital:** more than twice this city's. About 21,000 people can sustain an emergency
+  department and perhaps a micro-hospital, not a general hospital. Borrowing the rest from a city half an hour away
   is normal practice, and is how most American suburbs work.
+- **Criticisms:** demand is untested, and the monthly cost is understated even though it already needs about twice
+  the US median household income. Phasing works against the geometry, boroughs of 150 are too small to govern, the
+  charter lock brings back unelected control, and the project plan tests the least risky parts first.
 
 ## The central case used below
 
 These assumptions turn the README's description into numbers. Change them and the answers move.
 
-- A circle 1.5 miles across is 1.77 square miles (4.6 km2, about 1,130 acres).
-- 10% of that is the central civic circle and its ring park; 5% is the edge nature path. The remaining 85% (3.9
+- A circle 1 mile across is 0.79 square miles (2.0 km2, about 500 acres).
+- 10% of that is the central civic circle and its ring park; 5% is the edge nature path. The remaining 85% (1.7
   km2) is urban fabric.
 - Buildings cover 55% of the fabric; paths, fire lanes, pocket parks and borough spaces take the rest (assumption).
   Touching buildings still need daylight on two sides, which limits them to rows about 12 to 15 m deep and is why
   coverage cannot go much higher.
-- That gives 2.1 km2 of building footprint and 4.3 million m2 (about 46 million sq ft) of floor area over two
+- That gives 0.95 km2 of building footprint and 1.9 million m2 (about 20 million sq ft) of floor area over two
   storeys.
 - The ground floor of the mixed-use ring is non-residential; every other floor in the city is residential. The ring
   holds about 55 sq ft of commercial space per resident (section 2), about 6% of all floor area. 80% of gross floor
@@ -87,20 +93,20 @@ These assumptions turn the README's description into numbers. Change them and th
 - **The roof level.** The rooftop walkways are gone, and with them the public elevators, the crowd-rated roofs and
   the public path over every top-floor home.
 - **Commercial space.** Shops and offices sit in one ring sized to what the city can fill, not on every ground floor
-  at about five times that. Every home is within about 650 m of the ring in a straight line, under 10 minutes on
+  at about five times that. Every home is within about 430 m of the ring in a straight line, about 5 minutes on
   foot.
-- **Walking distances.** The edge is now 15 minutes on foot from the centre, not 30. Schools and clinics in the
+- **Walking distances.** The edge is now 10 minutes on foot from the centre, not 30. Schools and clinics in the
   centre are within reach of children.
 - **Emergency access.** Fire lanes are designed in from the start.
 - **Mobility.** There is now an answer for people who cannot walk.
 - **Jobs and phasing.** Both are now defined.
-- **Capital.** The full build is about a quarter of the original, and it is built by demand, not all at once.
+- **Capital.** The full build is about a ninth of the original, and it is built by demand, not all at once.
 
 **What remains, in rough order of severity**
 
 **1. Paying for it.**
 
-- A full build is still on the order of $13 to $20 billion, about $280,000 to $430,000 per resident (section 3).
+- A full build is still on the order of $6 to $9 billion, about $280,000 to $430,000 per resident (section 3).
   Housing here is not cheaper than elsewhere; the buildings are the cost, not the special infrastructure.
 - Starting small is the right response. A first phase of seven boroughs (about 1,000 people, the size of [Culdesac
   Tempe](https://www.punchlistmag.com/p/kicking-the-tires-on-car-free-living-in-arizona)) is roughly $260 to $390
@@ -129,7 +135,7 @@ These assumptions turn the README's description into numbers. Change them and th
 - A majority can vote against a minority. The charter needs protected rights as well as protected ideals.
 - A direct democracy still needs someone to run the city day to day. Arden, Delaware governs by an assembly of all
   residents, but it [meets four times a year](https://charters.delaware.gov/arden.shtml) and has 430 people. A city
-  of 47,000 needs a professional manager and a small executive answerable to the vote.
+  of 21,000 needs a professional manager and a small executive answerable to the vote.
 - Online ballots are hard to make both secret and auditable. That is acceptable for a members' association, but
   worth designing carefully.
 
@@ -139,7 +145,7 @@ These assumptions turn the README's description into numbers. Change them and th
   will own a car. Peachtree City, Georgia is a useful comparison: [38,000
   residents](https://peachtree-city.org/66/Facts-and-Figures), 100 miles of cart paths, and still a car suburb of
   Atlanta.
-- At half a car to one car per household, the four garages hold 9,500 to 19,000 spaces between them, and the roads
+- At half a car to one car per household, the four garages hold 4,000 to 8,500 spaces between them, and the roads
   outside carry the commuter traffic.
 - The household saving from car-free living ([$12,863 a year per
   car](https://mwg.aaa.com/news/press-release/september-15-2026), AAA) mostly disappears for those households.
@@ -148,7 +154,7 @@ These assumptions turn the README's description into numbers. Change them and th
 
 **Smaller issues worth noting**
 
-- **Fixed capacity.** A two-storey cap and a fixed boundary mean the city cannot grow past about 47,000. Once full,
+- **Fixed capacity.** A two-storey cap and a fixed boundary mean the city cannot grow past about 21,000. Once full,
   either rents rise or waiting lists form.
 - **The ring fills only as the city does.** At 55 sq ft per resident, a first phase of about 1,000 people supports
   about 55,000 sq ft of commercial space: a few shops and cafés, not a full supermarket. Until the city grows, the
@@ -188,8 +194,8 @@ enough:
   ladder trucks. Two storeys fit under that if parapets and roof structures are kept low.
 - **Avoid dead ends.** A dead-end lane longer than 150 ft needs a turning area, so lanes should run through from
   edge to edge. The README's one-way east-to-west roads already do this.
-- **How much lane that is.** A lane around every borough block would be about 60 km, covering about 10% of the
-  built-up area. With sprinklers and a 300 ft allowance, parallel lanes in one direction only would do: about 30
+- **How much lane that is.** A lane around every borough block would be about 27 km, covering about 10% of the
+  built-up area. With sprinklers and a 300 ft allowance, parallel lanes in one direction only would do: about 13
   km, or 5%.
 - **The surface.** It need not be asphalt. Reinforced grass and paver systems that carry the load are [accepted
   case by case](https://www.sandiego.gov/sites/default/files/legacy/fire/pdf/modifiedroadway.pdf).
@@ -211,50 +217,50 @@ enough:
 
 ## 2. Roughly how many people would a city of this size and density fit?
 
-About 47,000 at the central estimate, within a range of roughly 35,000 to 80,000. The central case gives 3.2
+About 21,000 at the central estimate, within a range of roughly 16,000 to 35,000. The central case gives 1.4
 million m2 of usable residential floor area; population then depends on how much space each person gets. With
-commercial space only in the ring, nearly every floor is homes, which is why these figures are about a third higher
-than for the earlier layout with mixed use on every ground floor.
+commercial space only in the ring, nearly every floor is homes, so the same land holds about a third more people
+than with mixed use on every ground floor.
 
 | Building coverage of the urban fabric | US space standard (73 m2 per person) | Between US and Europe (65 m2) | German standard (49 m2) | French or Japanese standard (about 40 m2) |
 | --- | --- | --- | --- | --- |
-| 45% | 36,000 | 41,000 | 53,000 | 64,000 |
-| 55% (central) | 44,000 | 50,000 | 64,000 | 78,000 |
-| 65% | 52,000 | 59,000 | 76,000 | 92,000 |
+| 45% | 16,000 | 18,000 | 23,000 | 28,000 |
+| 55% (central) | 20,000 | 22,000 | 29,000 | 35,000 |
+| 65% | 23,000 | 26,000 | 34,000 | 41,000 |
 
 Space standards are from the [US
 EIA](https://www.eia.gov/consumption/residential/data/2024/hc/pdf/HC10.9_2024.pdf),
 [Destatis](https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/09/PD25_336_31231.html) and
 [INSEE](https://www.insee.fr/fr/statistiques/1287961).
 
-If 47,000 is more than intended, the size sets it. On the same assumptions:
+The diameter sets the cap. On the same assumptions:
 
 | Diameter | Walk from edge to edge | Central population estimate |
 | --- | --- | --- |
 | 0.75 miles | 15 minutes | about 12,000 |
-| 1 mile | 20 minutes | about 21,000 |
-| 1.5 miles | 30 minutes | about 47,000 |
+| 1 mile (current) | 20 minutes | about 21,000 |
+| 1.5 miles (previous) | 30 minutes | about 47,000 |
 | 3 miles (original) | 1 hour | about 190,000 |
 
 Because boroughs are added by demand, these are caps on the finished city, not targets.
 
 Cross-checks:
 
-- 47,000 people is about 10,300 per km2 (26,600 per square mile) over the whole circle. A rowhouse tract in South
+- 21,000 people is about 10,200 per km2 (26,500 per square mile) over the whole circle. A rowhouse tract in South
   Philadelphia [reaches 41,000 per square
   mile](https://censusreporter.org/profiles/14000US42101002802-census-tract-2802-philadelphia-pa/), so the estimate
   is conservative for the housing type. It is lower here because of the civic centre, the parks and the commercial
   ring.
-- Ebenezer Howard planned 30,000 people in a 1,000-acre circular town, so this is about half as many again on the
-  same land.
+- Ebenezer Howard planned 30,000 people in a 1,000-acre circular town, so this is about two thirds of his population
+  on half the land.
 
-What 47,000 people implies:
+What 21,000 people implies:
 
-- About 19,000 households and about 310 boroughs, each roughly one block 110 m across.
-- About 7,000 public school pupils (14.8% of population, [NCES](https://nces.ed.gov/fastfacts/display.asp?id=372)),
-  of whom about 2,100 are of high school age: one very large high school or two to three of the [average US
+- About 8,300 households and about 140 boroughs, each roughly one block 110 m across.
+- About 3,100 public school pupils (14.8% of population, [NCES](https://nces.ed.gov/fastfacts/display.asp?id=372)),
+  of whom about 950 are of high school age: one high school, a little above the [average US
   size](https://nces.ed.gov/programs/digest/d21/tables/dt21_216.45.asp).
-- Something like 21,000 jobs needed, across the city's own businesses, remote work and commuters.
+- Something like 9,500 jobs needed, across the city's own businesses, remote work and commuters.
 
 **How big the mixed-use ring needs to be**
 
@@ -268,35 +274,34 @@ this size fills. These are rough figures:
 | Clinics, gyms, childcare, hotels and the rest | about 5 sq ft | Assumption |
 | Total | about 55 sq ft, range 40 to 80 | |
 
-- At 47,000 people that is about 2.6 million sq ft of ground floor, within a range of 1.9 to 3.8 million.
-- At the same 55% building coverage, the ring takes about 0.44 km2 (108 acres), 11% of the urban fabric: a band about
-  150 m deep, roughly one block, around the civic centre's ring park. Across the range it is 110 to 210 m deep.
-- The street along its inner edge, facing the park, is about 2.4 km long. Every home in the city is within about
-  650 m of the ring in a straight line, under 10 minutes on foot.
-- The ring's upper floors house about 2,800 people.
-- The earlier layout, with mixed use on every ground floor, had about 14 million sq ft of non-residential space,
-  about five times this and far more than the city could fill.
+- At 21,000 people that is about 1.15 million sq ft of ground floor, within a range of 0.8 to 1.7 million.
+- At the same 55% building coverage, the ring takes about 0.19 km2 (48 acres), 11% of the urban fabric: a band about
+  100 m deep, roughly one block, around the civic centre's ring park. Across the range it is 75 to 140 m deep.
+- The street along its inner edge, facing the park, is about 1.6 km long. Every home in the city is within about
+  430 m of the ring in a straight line, about 5 minutes on foot.
+- The ring's upper floors house about 1,200 people.
+- The earlier layout, with mixed use on every ground floor, gave about 60% of all ground floors to non-residential
+  use: about five times this, and far more than the city could fill.
 - Because it fills only as the population grows, the ring is built in stretches as boroughs are added (section 1).
 
 ## 3. What would taxes need to be like to support the public infrastructure?
 
 There are two separate bills: building the city, and running it.
 
-**Building it: roughly $13 to $20 billion at full build (central estimate about $16 billion).**
+**Building it: roughly $6 to $9 billion at full build (central estimate about $7.5 billion).**
 
 | Item | Estimate | Basis |
 | --- | --- | --- |
-| Buildings, 46 million sq ft | $11.5 to $17.3 billion | $200 to $300 per sq ft hard cost ([RLB, Miami multifamily, Q4 2025](https://www.rlb.com/wp-content/uploads/sites/4/2026/01/Q4-2025_QCR.pdf)) plus 25% soft costs (assumption) |
-| Paths, fire lanes, utilities, drainage, parks | $0.75 to $1.5 billion | Assumption |
-| Delivery vehicles and edge intake depots | under $0.05 billion | Assumption: a few dozen small electric vehicles and a depot at each garage; the borough hubs are rooms counted in the buildings |
-| Schools for about 7,000 pupils | about $0.45 billion | Assumption |
-| Edge garages, 9,500 to 19,000 spaces | $0.35 to $0.6 billion | Assumption |
-| Emergency department and small hospital | under $0.05 billion | [$7 to $30 million](https://www.emerus.com/articles/grow-hospital-think-micro/) for a micro-hospital, usually paid by the health system that runs it |
+| Buildings, 20 million sq ft | $5.1 to $7.7 billion | $200 to $300 per sq ft hard cost ([RLB, Miami multifamily, Q4 2025](https://www.rlb.com/wp-content/uploads/sites/4/2026/01/Q4-2025_QCR.pdf)) plus 25% soft costs (assumption) |
+| Paths, fire lanes, utilities, drainage, parks | $0.35 to $0.65 billion | Assumption |
+| Delivery vehicles and edge intake depots | under $0.05 billion | Assumption: a dozen or two small electric vehicles and a depot at each garage; the borough hubs are rooms counted in the buildings |
+| Schools for about 3,100 pupils | about $0.2 billion | Assumption |
+| Edge garages, 4,000 to 8,500 spaces | $0.15 to $0.3 billion | Assumption |
+| Emergency department or micro-hospital | under $0.05 billion | [$7 to $30 million](https://www.emerus.com/articles/grow-hospital-think-micro/) for a micro-hospital, usually paid by the health system that runs it |
 
-- The buildings are about 85% to 90% of the bill. Dropping the conveyor and the roof bridges took about $0.4 to $0.9
-  billion off it, but the larger population needs more school places and garage spaces, so the total barely moves.
+- The buildings are about 85% to 90% of the bill.
 - Because the city owns every building, this is recovered as rent, not tax. Financed at 5% over 40 years
-  (assumption), $13 to $16 billion costs about $0.75 to $0.95 billion a year.
+  (assumption), $5.8 to $7.1 billion costs about $0.34 to $0.41 billion a year.
 - That is $16,000 to $20,000 per resident per year, or 21% to 26% of average US personal income ([$76,994 per
   person in 2025](https://fred.stlouisfed.org/data/A792RC0A052NBEA)).
 - Commercial tenants now hold only about 6% of the floor area, so residents carry almost all of it: residential rent
@@ -317,9 +322,9 @@ There are two separate bills: building the city, and running it.
 | Schools | about $2,600 | [$17,619 per pupil](https://www.census.gov/newsroom/press-releases/2026/school-system-finances.html), if the city paid the whole cost |
 | Ordinary city services (public safety, parks, administration, paths) | $1,500 to $3,000 | Assumption; city general funds alone run [about $900 to $1,300](https://www.nlc.org/article/2025/06/18/population-growth-municipal-fiscal-outlook-growing-cities-higher-revenues-healthier-reserves/) |
 | Extra greenery, pocket parks and the nature path | $200 to $500 | Assumption |
-| Goods and trash delivery to the borough hubs | $150 to $400 | Assumption: a few dozen small vehicles, and some 60 to 120 drivers and depot staff |
+| Goods and trash delivery to the borough hubs | $150 to $400 | Assumption: a dozen or two small vehicles, and some 30 to 60 drivers and depot staff |
 
-- At $5,500 per resident the city needs about $260 million a year, which is about 7% of residents' personal income,
+- At $5,500 per resident the city needs about $115 million a year, which is about 7% of residents' personal income,
   or about $14,000 per household.
 - For comparison, the average US state and local tax burden is [11.2% of
   income](https://taxfoundation.org/data/all/state/tax-burden-by-state-2022/). The catch is that residents would
@@ -355,7 +360,7 @@ There is no single process for founding a city. This is a summary of research, n
   negotiates zoning and a master plan, builds, and incorporates later if at all. SpaceX's Starbase did this,
   [incorporating by a 212 to 6 vote in
   2025](https://www.texastribune.org/2025/05/03/spacex-starbase-texas-vote-elon-musk).
-- At about 1,100 acres and built in stages, this is now an ordinary-sized master-planned community. That is a far
+- At about 500 acres and built in stages, this is now an ordinary-sized master-planned community. That is a far
   easier approval than a 4,500-acre new city, and it could sit inside a willing existing city and use its services.
 
 **Direct democracy by app**
@@ -440,15 +445,15 @@ Not as a whole, but every piece of it exists somewhere.
   town](https://en.wikisource.org/wiki/Garden_Cities_of_To-morrow/Chapter_1) with a central garden ringed by public
   buildings and a park, 30,000 people on 1,000 acres, all land held in trust, and ground rents paying for services.
   Its shops sit in a glass arcade, the "Crystal Palace", that runs all round the central park: the same place as
-  this concept's mixed-use ring. At 1.5 miles across, this concept is the same size, with about half as many people
-  again. The other differences are that it is car-free and denser in form, and that it drops Howard's 5,000-acre
+  this concept's mixed-use ring. At 1 mile across, this concept is half the size, with about two thirds as many
+  people. The other differences are that it is car-free and denser in form, and that it drops Howard's 5,000-acre
   farm belt: food always comes from outside. Letchworth (1903) was built on Howard's idea and still exists.
 - **Walt Disney's original EPCOT (1966).** A radial city of 20,000 with traffic underground and every resident
   renting. [Never built](https://en.wikipedia.org/wiki/EPCOT_(concept)), and designed to avoid resident control,
   which is the opposite of the revised governance.
 - **Louvain-la-Neuve, Belgium (1969 onwards).** About 30,000 people; [the university owns all the
   land](https://en.wikipedia.org/wiki/Louvain-la-Neuve) and the centre is a pedestrian deck with traffic
-  underneath. Probably the nearest thing that was actually built, at about two thirds of this city's population.
+  underneath. Probably the nearest thing that was actually built, with about 40% more people than this city.
 
 **Resident self-government on leased land**
 
@@ -465,7 +470,7 @@ Not as a whole, but every piece of it exists somewhere.
 
 **Car-free living**
 
-- At small scale it works and lasts: Venice, the medina of Fes (about 300 hectares, two thirds the size of this
+- At small scale it works and lasts: Venice, the medina of Fes (about 300 hectares, half as big again as this
   circle), Zermatt, and Mackinac Island (cars banned since 1898).
 - Pontevedra, Spain pedestrianised the centre of a city of 83,000 from 1999, with [free car parks at the
   edge](https://en.wikipedia.org/wiki/Pontevedra).
@@ -473,7 +478,7 @@ Not as a whole, but every piece of it exists somewhere.
   space](https://en.wikipedia.org/wiki/Vauban,_Freiburg) and a tram to the city.
 - Culdesac Tempe (2023) is the US test: 288 apartments, nearly fully leased. Its follow-on project is "car-light"
   rather than car-free.
-- Peachtree City, Georgia has a population close to this city's and a second network for golf carts; it shows how
+- Peachtree City, Georgia has nearly twice this city's population and a second network for golf carts; it shows how
   readily a small vehicle becomes the default.
 
 **Moving goods without cars**
@@ -512,7 +517,7 @@ What the site needs, whatever the region:
   give up its car.
 - **High, dry ground.** Outside the floodplain and away from wetlands. This is the main tension with "warm and
   wet", and it rules out a lot of the Gulf coast.
-- **About 1,100 acres in one holding,** and realistically 1,500 to 2,500 with a buffer, the garages and the road
+- **About 500 acres in one holding,** and realistically 700 to 1,100 with a buffer, the garages and the road
   connections. Parcels this size exist on the edge of most Sunbelt metros, which was not true of the original 4,500
   acres.
 - **A willing host.** A city or county that will approve it and sell it water, sewer and emergency backup.
@@ -548,15 +553,15 @@ reason to treat shade, breeze and covered walkways as core infrastructure in any
 
 **The hospital**
 
-On paper this city is just large enough for a small general hospital, but with a large one half an hour away it can
-count on sustaining emergency care and a small satellite, and should borrow the rest.
+A general hospital needs more than twice the people this city will have. About 21,000 people can sustain a staffed
+emergency department, perhaps with a few short-stay beds, and should borrow the rest.
 
-- **What 47,000 people generate.** About 110 beds' worth of demand ([2.3 community hospital beds per 1,000
-  people](https://www.kff.org/other/state-indicator/total-hospital-beds/)), about 21,000 emergency visits a year,
-  or 60 a day ([CDC](https://www.cdc.gov/nchs/products/databriefs/db503.htm)), and about 500 births a year.
+- **What 21,000 people generate.** About 50 beds' worth of demand ([2.3 community hospital beds per 1,000
+  people](https://www.kff.org/other/state-indicator/total-hospital-beds/)), about 9,500 emergency visits a year,
+  or 26 a day ([CDC](https://www.cdc.gov/nchs/products/databriefs/db503.htm)), and about 220 births a year.
 - **What a general hospital needs.** Hospitals get efficient at [200 to 300
   beds](https://pmc.ncbi.nlm.nih.gov/articles/PMC5371367), which is the demand of roughly 90,000 to 130,000 people.
-  A smaller 100-bed hospital needs about 45,000 people, all of whom use it, which this city just reaches.
+  A smaller 100-bed hospital needs about 45,000 people, all of whom use it: more than twice this city.
 - **Not all of them will.** With a big-city hospital half an hour away, many residents will go there. Rural
   hospitals in counties next to urban ones are the ones that [lose patients and
   close](https://aspe.hhs.gov/reports/rural-hospitals-report).
@@ -589,12 +594,12 @@ The format that fits is a satellite of a health system in the neighbouring city:
 
 **Other infrastructure**
 
-What the city can and should run itself at 47,000 people:
+What the city can and should run itself at 21,000 people:
 
 - **Schools.** One high school and the primary schools that feed it.
 - **Fire and ambulance.** The standard is a first fire engine within [four minutes'
   travel](https://mtas.tennessee.edu/reference/estimating-travel-time-fire-apparatus), about 1.5 road miles. The
-  whole circle is within 0.75 miles of the centre, so one central station covers it. Towns this size typically run
+  whole circle is within 0.5 miles of the centre, so one central station covers it. Towns of about 35,000 typically run
   [three
   stations](https://www.leacounty.gov/DocumentCenter/View/546/US-Fire-Department-Profile-2020-Supporting-Tables-PDF)
   and [two
@@ -622,6 +627,90 @@ removing it. They depend on a willing neighbour, which makes the choice of host 
 site. And they are what makes starting small possible: the first boroughs can rely on the neighbour for nearly
 everything and take services in-house as the population grows.
 
+## 8. What are the strongest criticisms of the concept as it stands?
+
+A critical review of the concept in December 2026 raised the points below. Three of them have already been acted
+on: the conveyor and the rooftop walkways are gone, and commercial space sits in a ring sized to demand instead of on
+every ground floor. The rest are still open. Most are about whether people would choose to live here, which the
+sections above, written to find out whether the city can be built, do not test.
+
+**1. Demand is untested.**
+
+- The goal itself is proven: compact, car-free places of a few tens of thousands of people work (section 5). What is
+  not proven is that enough people want this particular package.
+- Each remaining feature is a separate bet, and each narrows who would move in: no car at home, or one parked at the
+  edge; renting for life with no home equity; government by app; the city as everyone's landlord; and Sunbelt
+  summers. A household has to accept all of them, so the market shrinks with each one.
+- New towns fail on demand far more often than on engineering. Palmanova's geometry attracted no one (section 5).
+- Nothing in this document measures demand at real prices yet.
+
+**2. The price is understated, and high.**
+
+- The rent in section 3 covers only the cost of capital. Even so, rent plus city services comes to about $4,300 to
+  $5,200 per household per month. At the usual 30% of income that needs $170,000 to $210,000 a year, about twice the
+  [US median household income of
+  $87,460](https://www.census.gov/newsroom/press-releases/2026/income-poverty-health-insurance-coverage.html) in 2025.
+- It leaves out the cost of running the buildings. In conventional US apartment buildings, operating costs including
+  property tax run at about [38% of potential rent](https://naahq.org/node/3100). Carried here, they would add about
+  60% to the rent, although the property tax part would also pay for schools that the running budget already counts.
+- Financing at 5% over 40 years is optimistic for an unproven new town. At 7%, the yearly cost of capital rises by
+  about 30%.
+- Nothing in the design makes building cheaper; the only real lever is smaller homes (section 3). A community-focused
+  city priced for households on about twice the median income is a tension the charter has to face, whether with
+  smaller homes, a share of subsidised homes, or a plain statement of who the city is for.
+
+**3. Phasing works against the geometry.**
+
+- Building centre-first puts the first boroughs between the centre and the edge, while the garages, the intake
+  depots and the roads in are all at the edge. They have to be built, or stood in for, before anyone moves in, and
+  the road in crosses land that is not built on yet. At 1 mile across the gap is only about 400 m, which makes this
+  easier than it was at 1.5 miles.
+- A first phase of about 1,000 people cannot support a supermarket or much else (section 1), so "everything within
+  walking distance" is exactly what the first residents do not get, and they are the ones who set the city's
+  reputation.
+- The civic centre is sized for the finished city and would sit mostly empty for years.
+- An alternative is to build the first phase as a wedge from the edge to the centre, ideally beside an existing
+  town's shops or a transit line, so that it touches a garage, the centre and outside shops at once. Each phase
+  should then be a complete small town on its own.
+
+**4. Boroughs of 150 are too small to be a unit of government.**
+
+- 150 people is about 60 households, a single block. At 21,000 people that makes about 140 boroughs, each with its
+  own taxes, self-organisation and delivery hub: 140 homeowner associations. A hub for 60 households is a mailroom.
+- The number echoes Dunbar's number, which describes how many relationships one person can keep up, not the right
+  size for a political unit.
+- The classic planning unit is Clarence Perry's neighbourhood unit (1929): [5,000 to 9,000
+  residents](https://en.wikipedia.org/wiki/Neighbourhood_unit), enough to support a school, with a walk to it of
+  about a quarter mile. At 21,000 people that means about three neighbourhoods, each with its own primary school,
+  with the block of 150 kept as the informal social unit. It would also move primary schools out of the centre and
+  closer to home.
+
+**5. The charter lock brings back unelected control.**
+
+- Section 4's way to make the charter hard to change is a purpose trust whose committee and enforcers must agree
+  unanimously. That is a small group nobody elects, holding a permanent veto over every resident: the original
+  benevolent dictator again, only slower.
+- A charter nobody can change also cannot adapt when part of the design fails. It needs an amendment path residents
+  can actually use, for example a large supermajority in two votes some years apart, with the outside veto kept for
+  a short list of core protections.
+- When the landlord and the government are the same resident body, evictions become political, and choosing tenants
+  works like a co-op board, which carries [fair housing](https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1968)
+  risk.
+- With rents set at cost and a fixed number of homes, a waiting list rather than price decides who gets in once the
+  city is full, and the residents already inside vote on its rules.
+- Public schools are not the city's to run in the likeliest states: [Florida has 67 school districts, one per
+  county](https://en.wikipedia.org/wiki/Education_in_Florida). The schools in the centre would belong to the county
+  district, or be charter schools.
+
+**6. The project plan tests the least risky parts first.**
+
+- Goals 4 and 5 in the README, a simulator and an explorable website, would test pedestrian flows and delivery
+  logistics. Those are unlikely to sink the project.
+- New towns fail on money, demand and finding a willing host. The checks for those are cheap by comparison:
+  - a first-phase budget with full operating costs, from a cost consultant;
+  - a demand test at real prices, for example the explorable website with a price list and a waiting list;
+  - a conversation with one candidate county or host city (section 6).
+
 ## Confidence
 
 - **Firmest:** the area and capacity arithmetic, the legal limits on municipal government and online voting, and
@@ -629,6 +718,7 @@ everything and take services in-house as the population grows.
 - **Rough:** every cost figure, and the commercial space per resident that sizes the ring. Building cost per square
   foot, the delivery service and the operating budget could each be off by a factor of two, and the ring could need
   half again as much space or about a quarter less. The fire lane lengths are geometry, not a design.
+- **Judgement:** the criticisms in section 8, which are one review's reading of the concept rather than findings.
 - **Rules of thumb, not standards:** the population thresholds for hospitals. They are worked out from average US
   demand and assume every resident uses the local facility.
 - **Not checked:** state tenant law on lifetime leases, how courts treat purpose trusts and covenants in each
