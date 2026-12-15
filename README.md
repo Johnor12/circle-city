@@ -8,8 +8,8 @@ exercise, outdoors, work, food and shelter.
 The city has no ambition of becoming self sustaining (unlike Howard's garden cities): food would always come from
 outside.
 
-The project would start small, with just the inner circle carved out and one or more boroughs around it. Shared
-infrastructure would be built out as needed, and boroughs added by demand.
+The project would start small, with just the inner circle carved out, a first stretch of the mixed use ring around it
+and one or more boroughs beyond that. Shared infrastructure would be built out as needed, and boroughs added by demand.
 
 This repository is at the idea stage: it holds the concept as first written down, and the plan for testing it.
 
@@ -27,26 +27,29 @@ This repository is at the idea stage: it holds the concept as first written down
   paths.
 - People who cannot walk can get a permit for a low speed (under 15 mph) vehicle.
 
-### Conveyor network
+### Goods delivery
 
-- A system of conveyor belts for small to medium sized objects runs above the second floors (think of a warehouse
-  conveyor system). It moves groceries, trash and deliveries around.
-- The conveyor does not reach every building. It connects hubs where goods arrive and are dispatched, one per
-  borough, which dramatically reduces the cost and complexity of the system.
+- Small, low speed vehicles on the city's roads move groceries, trash and deliveries around. There is no conveyor
+  network.
+- Trucks from outside unload at intake depots by the edge garages. From there the small vehicles carry goods to hubs
+  where they arrive and are dispatched, one per borough, so vehicles do not need to reach every building.
 - Citizens can order and receive most goods through this system, by way of their borough's hub.
 - It is owned and operated by the city, but all businesses and citizens have access to it. It is supported by tax
   income plus fees.
 
-### Rooftop walkways
+### Walking
 
-- Rooftops are connected by walkways which allow pedestrians to move freely between them.
-- That implies all buildings must have public access to their roofs.
+- People get around on foot at ground level, on the city's paths and natural surface roads. There are no rooftop
+  walkways or other raised pedestrian levels.
 
-### Dense, mixed use land
+### Dense land, with a mixed use ring
 
-- All buildings are two stories tall. The top floor is guaranteed residential; the bottom floor is mixed use
-  (residential, commercial, office space and so on).
-- Buildings are built touching, except for narrow gaps for roads and alleyways.
+- All buildings are two stories tall, built touching except for narrow gaps for roads and alleyways.
+- A dedicated ring of mixed use buildings wraps the city center, just outside its ring park. Their first floors hold
+  commercial, office and other non-residential space; their second floors are residential.
+- The ring is sized to hold the commercial space the city's population can support, and no more: at full build it is
+  about one block deep (see [open-questions.md](open-questions.md)).
+- Outside the ring, buildings are fully residential.
 
 ### Ownership and leases
 
@@ -75,7 +78,7 @@ This repository is at the idea stage: it holds the concept as first written down
 ### Community focused: boroughs
 
 - The city is divided into boroughs of roughly 150 people.
-- Each borough has its own name, identity, community space, pocket garden, conveyor hub, taxes and community
+- Each borough has its own name, identity, community space, pocket garden, delivery hub, taxes and community
   activities.
 
 ### Tech enabled: the city app
@@ -117,7 +120,6 @@ The city is small enough to walk from end to end in about half an hour: 1.5 mile
 
 First-pass answers to these are in [open-questions.md](open-questions.md).
 
-- Is rain an issue for the conveyor network, given that it runs outdoors above the second floors in a wet climate?
 - Are there any obvious major problems with the proposal?
 - Roughly how many people would a city of this size and density fit?
 - What would taxes need to be like to support all of the public infrastructure proposed?
